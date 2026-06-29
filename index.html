@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael Tavares | Portfólio</title>
+    <!-- Arquivo de Estilos Principal -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Conexões de Fontes Independentes -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Alex+Brush&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Ícones: Font Awesome v6 e Devicon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body class="tema-claro">
+
+    <!-- Barra de Navegação Superior -->
+    <header class="barra-navegacao">
+        <div class="conteiner-navegacao">
+            <div class="area-logo">
+                <span class="icone-codigo">&lt;/&gt;</span>
+                <h1 class="nome-marca">Rafael Tavares</h1>
+            </div>
+            
+            <!-- Links do Desktop -->
+            <nav class="links-navegacao">
+                <a href="#inicio" class="item-navegacao ativo">Início</a>
+                <a href="#sobre" class="item-navegacao">Sobre Mim</a>
+                <a href="#educacao" class="item-navegacao">Educação</a>
+                <a href="#portfolio" class="item-navegacao">Portfólio</a>
+                <a href="#contato" class="item-navegacao">Contato</a>
+                
+                <button id="botaoAlternarTema" class="botao-tema" aria-label="Alternar Tema">
+                    <span class="texto-modo">Tema Escuro</span>
+                </button>
+            </nav>
+
+            <!-- Botão Hamburguer exclusivo para Mobile -->
+            <button class="botao-menu-mobile" id="gatilhoMenuMobile" aria-label="Abrir Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menu de Gaveta Mobile -->
+        <div class="menu-gaveta-mobile" id="gavetaMenuMobile">
+            <button class="botao-fechar-mobile" id="fecharMenuMobile"><i class="fa-solid fa-xmark"></i></button>
+            <a href="#inicio" class="item-mobile">Início</a>
+            <a href="#sobre" class="item-mobile">Sobre Mim</a>
+            <a href="#educacao" class="item-mobile">Educação</a>
+            <a href="#portfolio" class="item-mobile">Portfólio</a>
+            <a href="#contato" class="item-mobile">Contato</a>
+            <button id="botaoAlternarTemaMobile" class="botao-tema-mobile">Alternar Tema</button>
+        </div>
+    </header>
+
+    <!-- Navegação Lateral -->
+    <nav class="navegacao-lateral" aria-label="Navegação Rápida">
+        <a href="#inicio" class="ponto-lateral ativo" data-secao="inicio" title="Início"><i class="fa-solid fa-house"></i></a>
+        <a href="#sobre" class="ponto-lateral" data-secao="sobre" title="Sobre Mim"><i class="fa-solid fa-user"></i></a>
+        <a href="#educacao" class="ponto-lateral" data-secao="educacao" title="Educação"><i class="fa-solid fa-graduation-cap"></i></a>
+        <a href="#portfolio" class="ponto-lateral" data-secao="portfolio" title="Portfólio"><i class="fa-solid fa-briefcase"></i></a>
+        <a href="#contato" class="ponto-lateral" data-secao="contato" title="Contato"><i class="fa-solid fa-envelope"></i></a>
+    </nav>
+
+    <main class="conteudo-principal">
+
+        <!-- Seção 1: Início -->
+        <section id="inicio" class="secao-tela-cheia layout-inicio">
+            <div class="conteudo-texto-inicio">
+                <p class="subtitulo-inicio">Olá, mundo!</p>
+                <div class="bloco-titulo-desalinhado">
+                    <span class="introducao-prefixo">Meu nome é</span>
+                    <h2 class="titulo-principal-inicio">Rafael Tavares</h2>
+                    <span class="introducao-sufixo">e eu sou um</span>
+                </div>
+                
+                <!-- Máquina de Escrever Dinâmica -->
+                <div class="conteiner-digitacao">
+                    <span class="texto-digitando" id="maquinaEscrever"></span><span class="cursor-digitacao">|</span>
+                </div>
+                
+                <p class="texto-desenvolvimento">em desenvolvimento</p>
+                <p class="texto-trocadilho">(trocadilho absolutamente intencional)</p>
+            </div>
+
+            <!-- Moldura de Imagem com Efeito Artístico -->
+            <div class="area-imagem-inicio">
+                <div class="textura-fundo-pincel"></div>
+                <div class="borda-artistica-imagem"></div>
+                <figure class="janela-foto-perfil">
+                    <img src="img/perfil-3.jpg" alt="Fotografia de perfil de Rafael Tavares" class="foto-perfil-inicio">
+                </figure>
+            </div>
+
+        </section>
+        <!-- Seção 2: Sobre Mim -->
+        <section id="sobre" class="secao-tela-cheia layout-sobre">
+            <div class="titulo-secao-fundo" data-titulo="SOBRE">SOBRE</div>
+            <div class="conteiner-sobre-conteudo">
+                <!-- Coluna Esquerda: Texto de Introdução -->
+                <div class="coluna-esquerda-sobre">
+                    <p class="texto-introducao-sobre">
+                        Apaixonado por tecnologia desde criança, nem mesmo uma escolha inesperada pela maioria ao passar no vestibular conseguiu me manter longe por muito tempo. Meu primeiro "emprego" foi a oportunidade de ser auxiliar de manutenção de computadores na escola onde eu fazia um curso de Informática Básica e Datilografia (e com isso nem preciso mais dizer minha idade...)
+                    </p>
+                </div>
+                
+                <!-- Coluna Direita: Pasta Hobbies -->
+                <div class="estrutura-gaveteiro-hobbies">
+                    <div class="conteiner-gabinete" id="gabinetePastasHobbies">
+                        
+                        <!-- Capa Deslizante da Pasta -->
+                        <button class="cobertura-pasta-sobreposta" id="gatilhoAbrirPasta" aria-label="Abrir Pasta de Hobbies">
+                            <div class="distintivo-central-capa">
+                                <span class="icone-pasta">📁</span>
+                                <h3>Meus Hobbies</h3>
+                                <p class="dica-clique">Clique para abrir...</p>
+                            </div>
+                        </button>
+
+                        <!-- Cabeçalho Interno -->
+                        <div class="linha-cabecalho-abas">
+                            <div class="grupo-abas-pastas" role="tablist" aria-label="Abas de Hobbies">
+                                <button class="rotulo-aba-pasta ativo" data-aba-hobby="judo" role="tab" aria-selected="true">
+                                    <span class="texto-aba">Judô</span>
+                                </button>
+                                <button class="rotulo-aba-pasta" data-aba-hobby="bateria" role="tab" aria-selected="false">
+                                    <span class="texto-aba">Bateria</span>
+                                </button>
+                                <button class="rotulo-aba-pasta" data-aba-hobby="snowboard" role="tab" aria-selected="false">
+                                    <span class="texto-aba">Snowboard</span>
+                                </button>
+                                <button class="rotulo-aba-pasta" data-aba-hobby="arq" role="tab" aria-selected="false">
+                                    <span class="texto-aba">Arquiteura</span>
+                                </button>
+                            </div>
+                            <button class="botao-fechar-pasta" id="gatilhoFecharPasta" aria-label="Fechar Pasta">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+
+                        <!-- Folhas de Hobbies -->
+                        <div class="documento-corpo-pasta">
+                            <div class="linhas-diagonais-fundo"></div>
+
+                            <!-- Página 1: Judô -->
+                            <div class="pagina-documento ativo" id="folha-judo" role="tabpanel">
+                                <div class="janela-midia-documento">
+                                    <img src="img/judo-1.jpg" alt="Rafael Tavares em competição de Judô">
+                                </div>
+                                <div class="contexto-texto-documento">
+                                    <h4 class="titulo-documento">Judoca</h4>
+                                    <div class="linha-divisora-doc"></div>
+                                    <p>Atualmente na faixa azul (Rokkyū, 6º Kyu), pratico desde Fevereiro de 2025. Prática voltada ao controle estrutural e disciplina tática dentro e fora dos tatames.</p>
+                                </div>
+                            </div>
+
+                            <!-- Página 2: Bateria -->
+                            <div class="pagina-documento" id="folha-bateria" role="tabpanel">
+                                <div class="janela-midia-documento">
+                                    <img src="img/drums.jpg" alt="Bateria em estúdio musical">
+                                </div>
+                                <div class="contexto-texto-documento">
+                                    <h4 class="titulo-documento">Baterista</h4>
+                                    <div class="linha-divisora-doc"></div>
+                                    <p>Pratico há aproximadamente seis anos sempre que tenho a oportunidade, mas a oportunidade anda bem escondida nos últimos anos....</p>
+                                </div>
+                            </div>
+
+                            <!-- Página 3: Snowboard -->
+                            <div class="pagina-documento" id="folha-snowboard" role="tabpanel">
+                                <div class="janela-midia-documento">
+                                    <img src="img/sb3.png" alt="Prática de snowboard na montanha">
+                                </div>
+                                <div class="contexto-texto-documento">
+                                    <h4 class="titulo-documento">Snowboarder</h4>
+                                    <div class="linha-divisora-doc"></div>
+                                    <p>Apesar de ter tido a oportunidade de conhecer esse maravilhoso esporte há mais de dez anos, e de não ter mais tido a mesma sorte há mais de nove, este ainda permanece sendo o meu hobby e esporte favorito. Nada se compara à sensação de estar descendo encostas cobertas de neve.</p>
+                                </div>
+                            </div>
+
+                            <!-- Página 4: Arquitetura -->
+                            <div class="pagina-documento" id="folha-arq" role="tabpanel">
+                                <div class="janela-midia-documento">
+                                    <img src="img/grad-arq.jpg" alt="Rafael Tavares vestindo toga">
+                                </div>
+                                <div class="contexto-texto-documento">
+                                    <h4 class="titulo-documento">Arquiteto Urbanista</h4>
+                                    <div class="linha-divisora-doc"></div>
+                                    <p>Sou formado em Arquitetura e Urbanismo pela Universidade de Passo Fundo desde 2019. Por mais que eu não tenha conseguido utilizar o diploma, não me arrependo nem por um segundo de ter escolhido esse curso.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Seção 3: Educação & Painel de Competências -->
+        <section id="educacao" class="secao-tela-cheia layout-educacao">
+            <div class="titulo-secao-fundo" data-titulo="EDUCAÇÃO">EDUCAÇÃO</div>
+            <div class="conteiner-grade-educacao">
+                
+                <!-- FILA SUPERIOR: Formação Acadêmica e Lista de Cursos -->
+                <div class="disposicao-superior-educacao">
+                    
+                    <!-- Coluna Esquerda: Formação Acadêmica -->
+                    <div class="bloco-fila-educacao">
+                        <h3 class="subtitulo-secao-padrao">Formação Acadêmica</h3>
+                        <div class="cartao-diploma-academico">
+                            <div class="tarja-acentuada-cartao"></div>
+                            <div class="corpo-cartao-diploma">
+                                <span class="etiqueta-instituicao">UNINTER</span>
+                                <h4 class="titulo-graduacao">CST em Análise e Desenvolvimento de Sistemas</h4>
+                                <div class="linha-tempo-formatura">
+                                    <div class="datas-linha-tempo"><span>Ago 2025</span><span>Jun 2028</span></div>
+                                    <div class="barra-total-tempo"><div class="barra-progresso-tempo" style="width: 33.3%;"></div></div>
+                                    <p class="texto-status-tempo">Cursando (Duração: 2,5 anos)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita: Cursos -->
+                    <div class="bloco-fila-educacao">
+                        <h3 class="subtitulo-secao-padrao">Cursos e Certificações</h3>
+                        <div class="grade-cursos-expansiva">
+                            
+                            <!-- Curso 1 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="fa-solid fa-shield-halved icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">Junior Cybersecurity Analyst</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status em-progresso">Status: Em Andamento</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 2 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="fa-solid fa-shield-halved icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">Cybersecurity Defense Analyst</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status em-progresso">Status: Em Andamento</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 3 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="fa-solid fa-network-wired icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">Network Technician Career Path</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status em-progresso">Status: Em Andamento</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 4 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="fa-solid fa-computer icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">IT Support Specialist Path</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status em-progresso">Status: Em Andamento</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 5 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="devicon-linux-plain icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">Linux Essentials Course</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status concluido">Status: Concluído</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 6 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="devicon-html5-plain icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">HTML Essentials Course</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status concluido">Status: Concluído</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 7 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="devicon-css3-plain icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">CSS Essentials Course</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status concluido">Status: Concluído</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 8 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="devicon-javascript-plain icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">JavaScript Essentials</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status concluido">Status: Concluído</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 9 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="devicon-python-plain icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">Python Essentials</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Cisco Networking Academy</p>
+                                    <p class="meta-status em-progresso">Status: Em Andamento</p>
+                                </div>
+                            </div>
+
+                            <!-- Curso 10 -->
+                            <div class="item-curso-inteligente">
+                                <div class="cabecalho-curso-visivel">
+                                    <i class="devicon-java-plain icone-plataforma"></i>
+                                    <span class="nome-curso-titulo">Java Foundations Training</span>
+                                </div>
+                                <div class="detalhes-curso-hover">
+                                    <p class="meta-provedor">Fonte: Oracle MyLearn</p>
+                                    <p class="meta-status concluido">Status: Concluído</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FILA INFERIOR: Grade Linguagens com Hover Descritivo -->
+                <div class="bloco-fila-educacao-tecnologias">
+                    <h3 class="subtitulo-secao-padrao">Linguagens e Ferramentas</h3>
+                    <div class="grade-circular-competencias">
+                        
+                        <!-- Skill: Python -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 50;">
+                                <i class="devicon-python-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">50%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">Python</span>
+                        </div>
+
+                        <!-- Skill: Java -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 50;">
+                                <i class="devicon-java-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">50%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">Java</span>
+                        </div>
+
+                        <!-- Skill: HTML5 -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 66;">
+                                <i class="devicon-html5-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">66%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">HTML5</span>
+                        </div>
+
+                        <!-- Skill: CSS3 -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 75;">
+                                <i class="devicon-css3-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">75%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">CSS3</span>
+                        </div>
+
+                        <!-- Skill: JavaScript -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 50;">
+                                <i class="devicon-javascript-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">50%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">JavaScript</span>
+                        </div>
+
+                        <!-- Skill: SQL -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 50;">
+                                <i class="devicon-mysql-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">50%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">SQL</span>
+                        </div>
+
+                        <!-- Skill: Linux -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 50;">
+                                <i class="devicon-linux-plain icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">50%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">Linux</span>
+                        </div>
+
+                        <!-- Skill: Cybersegurança -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 33;">
+                                <i class="fa-solid fa-shield-halved icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">33%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">Segurança</span>
+                        </div>
+
+                        <!-- Skill: Redes -->
+                        <div class="div-anel-tecnico">
+                            <div class="anel-progresso-conico" style="--porcentagem: 33;">
+                                <i class="fa-solid fa-network-wired icone-interno-anel"></i>
+                                <div class="balao-hover-porcentagem">33%</div>
+                            </div>
+                            <span class="texto-rotulo-anel">Redes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Portfólio -->
+        <section id="portfolio" class="secao-tela-cheia layout-portfolio">
+            <div class="titulo-secao-fundo" data-titulo="PORTFÓLIO">PORTFÓLIO</div>
+            <div class="conteiner-estante-portfolio">
+                <div class="grade-estante-projetos">
+                    
+                    <!-- Projeto 1: Calculadora -->
+                    <div class="cartao-projeto-livro" tabindex="0">
+                        <div class="faixa-titulo-vertical">
+                            <h4>Calculadora</h4>
+                        </div>
+                        <div class="conteudo-expandido-projeto">
+                            <div class="janela-foto-projeto">
+                                <img src="img/calc.png" height="240px" alt="Calculadora" class="marcador-foto-projeto">
+                            </div>
+                            <div class="detalhes-texto-projeto">
+                                <h5>Calculadora</h5>
+                                <p>Um projeto que utilizo como padrão para testar meus conhecimentos na linguagem que estou estudando.</p>
+                                <div class="tags-tecnologias-projeto">
+                                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>Java</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 2: Cofrinho -->
+                    <div class="cartao-projeto-livro" tabindex="0">
+                        <div class="faixa-titulo-vertical">
+                            <h4>Cofrinho POO</h4>
+                        </div>
+                        <div class="conteudo-expandido-projeto">
+                            <div class="janela-foto-projeto">
+                                <div class="marcador-foto-projeto">Imagem do Projeto</div>
+                            </div>
+                            <div class="detalhes-texto-projeto">
+                                <h5>Cofrinho</h5>
+                                <p>Trabalho final desenvolvido para a disciplina de Programação Orientada a Objetos, aplicando conceitos de herança e polimorfismo.</p>
+                                <div class="tags-tecnologias-projeto">
+                                    <span>Java</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 3: Banco de Dados -->
+                    <div class="cartao-projeto-livro" tabindex="0">
+                        <div class="faixa-titulo-vertical">
+                            <h4>Banco de Dados</h4>
+                        </div>
+                        <div class="conteudo-expandido-projeto">
+                            <div class="janela-foto-projeto">
+                                <img src="img/ER.svg" height="240px" alt="Modelo Entidade-Relacionamento" class="marcador-foto-projeto">
+                            </div>
+                            <div class="detalhes-texto-projeto">
+                                <h5>Banco de Dados Relacional</h5>
+                                <p>Modelagem estrutural e normalização de tabelas desenvolvidas como projeto final da disciplina de Banco de Dados.</p>
+                                <div class="tags-tecnologias-projeto">
+                                    <span>SQL</span><span>MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 4: Levantamento de Requisitos -->
+                    <div class="cartao-projeto-livro" tabindex="0">
+                        <div class="faixa-titulo-vertical">
+                            <h4>Análise de Requisitos</h4>
+                        </div>
+                        <div class="conteudo-expandido-projeto">
+                            <div class="janela-foto-projeto">
+                                <img src="img/diagClasse.svg" height="240px" alt="Diagrama de Classes" class="marcador-foto-projeto">
+                            </div>
+                            <div class="detalhes-texto-projeto">
+                                <h5>Análise de Requisitos</h5>
+                                <p>Documentação completa de especificação de casos de uso e levantamento de requisitos para a disciplina de Análise de Sistemas.</p>
+                                <div class="tags-tecnologias-projeto">
+                                    <span>UML</span><span>Análise de Sistemas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 5: Blackjack -->
+                    <div class="cartao-projeto-livro" tabindex="0">
+                        <div class="faixa-titulo-vertical">
+                            <h4>Jogo Blackjack</h4>
+                        </div>
+                        <div class="conteudo-expandido-projeto">
+                            <div class="janela-foto-projeto">
+                                <img src="img/blackjack.png" width="240px" alt="Blackjack" class="marcador-foto-projeto">
+                            </div>
+                            <div class="detalhes-texto-projeto">
+                                <h5>Blackjack</h5>
+                                <p>Desenvolvimento prático de um jogo de cartas interativo baseado em loops lógicos estruturados durante curso de desenvolvimento.</p>
+                                <div class="tags-tecnologias-projeto">
+                                    <span>JavaScript</span><span>Lógica</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 6: Leads Tracker -->
+                    <div class="cartao-projeto-livro" tabindex="0">
+                        <div class="faixa-titulo-vertical">
+                            <h4>Leads Tracker</h4>
+                        </div>
+                        <div class="conteudo-expandido-projeto">
+                            <div class="janela-foto-projeto">
+                                <img src="img/ext.png" width="240px" alt="Leads Tracker Extension" class="marcador-foto-projeto">
+                            </div>
+                            <div class="detalhes-texto-projeto">
+                                <h5>Leads Tracker</h5>
+                                <p>Extensão de navegador criada para capturar e organizar links úteis e contatos de potenciais clientes de forma dinâmica, criado durante um curso.</p>
+                                <div class="tags-tecnologias-projeto">
+                                    <span>JavaScript</span><span>Web API</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 5: Contato -->
+        <section id="contato" class="secao-tela-cheia layout-contato">
+            <div class="titulo-secao-fundo" data-titulo="CONTATO">CONTATO</div>
+
+            <div class="div-contato">
+                <!-- Coluna Esquerda: Informações de Contato -->
+                <div class="coluna-informacoes-contato">
+                    <h3 class="subtitulo-secao-padrao">Não hesite em me contatar!</h3>
+                    <p class="descricao-contato">
+                        Tem um projeto em mente? Vamos bater um papo! Adoro transformar ideias criativas em realidade e colaborar com grandes visões.
+                    </p>
+
+                    <div class="lista-detalhes-contato">
+                        <div class="item-detalhe">
+                            <div class="icone-detalhe"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="texto-detalhe">
+                                <h4>Localização</h4>
+                                <p>Lajeado, Rio Grande do Sul, Brasil.</p>
+                            </div>
+                        </div>
+
+                        <div class="item-detalhe">
+                            <div class="icone-detalhe"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="texto-detalhe">
+                                <h4>E-mail</h4>
+                                <p>rtavares.dev@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="item-detalhe">
+                            <div class="icone-detalhe"><i class="fa-solid fa-phone"></i></div>
+                            <div class="texto-detalhe">
+                                <h4>Telefone</h4>
+                                <p>+55 (51) 99000-4949</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botões Redes Sociais -->
+                    <div class="linha-redes-sociais">
+                        <a href="https://www.linkedin.com/in/rtavares-dev" target="_blank" class="circulo-social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://github.com/rafael-tavares-dev" target="_blank" class="circulo-social" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://wa.me/555190004949" target="_blank" class="circulo-social" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Coluna Direita: Formulário -->
+                <div class="coluna-formulario-contato">
+                    <form class="formulario-contato-customizado" id="formularioContato">
+                        <div class="linha-formulario-dupla">
+                            <input type="text" id="campoNome" placeholder="DIGITE SEU NOME" required>
+                            <input type="email" id="campoEmail" placeholder="DIGITE SEU E-MAIL" required>
+                        </div>
+                        <input type="text" id="campoAssunto" placeholder="DIGITE O ASSUNTO" required>
+                        <textarea id="campoMensagem" placeholder="DIGITE SUA MENSAGEM" rows="5" required></textarea>
+                        <button type="submit" class="botao-enviar-customizado">
+                            <span class="texto-botao-enviar">ENVIAR MENSAGEM</span>
+                            <span class="circulo-icone-botao">
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <footer class="barra-rodape">
+                <p>&copy; 2026 Rafael Tavares. Todos os direitos reservados.</p>
+            </footer>
+        </section>
+    </main>
+
+    <!-- Botão Flutuante Retornar ao Topo -->
+    <button class="botao-acao-topo" id="botaoRetornoTopo" aria-label="Voltar para o Início">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
