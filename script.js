@@ -191,15 +191,19 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // --- 3.5. VALIDAÇÃO E SIMULAÇÃO DE ENVIO DO FORMULÁRIO ---
+    // --- 3.5. VALIDAÇÃO E ENVIO DO FORMULÁRIO ---
     const formulario = document.getElementById("formularioContato");
+    
     function exibirAlerta(mensagem, status) {
         const alertaAntigo = document.querySelector(".notificacao-toast");
         if (alertaAntigo) alertaAntigo.remove();
+
         const toast = document.createElement("div");
         toast.className = `notificacao-toast ${status}`;
-        const icone = status === "sucesso" ? '<i class="fa-solid fa-circle-check"></i>' : '<i class="fa-solid fa-circle-excursion"></i>';
+
+        const icone = status === "sucesso" ? '<i class="fa-solid fa-circle-check"></i>' : '<i class="fa-solid fa-circle-exclamation"></i>';
         toast.innerHTML = `${icone} <span>${mensagem}</span>`;
+
         document.body.appendChild(toast);
         setTimeout(() => {
             toast.classList.add("mostrar");
@@ -211,8 +215,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     if (formulario) {
-        formulario.addEventListener("submit", (evento) => {
+        formulario.addEventListener("submit", async (evento) => {
             evento.preventDefault();
+
             const nome = document.getElementById("campoNome").value.trim();
             const email = document.getElementById("campoEmail").value.trim();
             const assunto = document.getElementById("campoAssunto").value.trim();
@@ -231,9 +236,50 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            // 3. Simulação de Sucesso no Envio
-            formulario.reset();
-            exibirAlerta("Mensagem enviada com sucesso! Obrigado pelo contato.", "sucesso");
+            // 3. Target the submit button to handle loading states
+            const submitBtn = formulario.querySelector('button[type="submit"]');
+            const btnTextSpan = submitBtn.querySelector('.texto-botao-enviar');
+            const originalText = submitBtn.textContent;
+
+            submitBtn.textContent = "Enviando...";
+            submitBtn.disabled = true;
+
+            const payload = {
+            access_key: "168c9d88-e2aa-418e-a10a-10112e5cab6c",
+            name: nome,
+            email: email,
+            subject: assunto,
+            message: mensagem
+            };
+
+            try {
+                const response = await fetch("https://api.web3forms.com/submit", {
+                    method: "POST",
+                    headers: {
+                    "Content-Type": "application/json",
+                    "Accept": "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    formulario.reset();
+                    exibirAlerta("Mensagem enviada com sucesso! Obrigado pelo contato.", "sucesso");
+                } else {
+                    exibirAlerta("Erro ao enviar: " + data.message, "erro");
+                }
+
+            } catch (error) {
+                exibirAlerta("Algo deu errado. Verifique sua conexão e tente novamente.", "erro");
+            } finally {
+                const currentTextSpan = formulario.querySelector('.texto-botao-enviar');
+                if (currentTextSpan) {
+                    currentTextSpan.textContent = originalText;
+                }
+                submitBtn.disabled = false;
+            }
         });
     }
 });
