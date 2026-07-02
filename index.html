@@ -615,13 +615,14 @@
 
                 <!-- Coluna Direita: Formulário -->
                 <div class="coluna-formulario-contato">
-                    <form class="formulario-contato-customizado" id="formularioContato">
+                    <form action="https://api.web3forms.com/submit" method="POST" class="formulario-contato-customizado" id="formularioContato">
+                        <input type="hidden" name="access_key" value="168c9d88-e2aa-418e-a10a-10112e5cab6c">
                         <div class="linha-formulario-dupla">
-                            <input type="text" id="campoNome" placeholder="DIGITE SEU NOME" required>
-                            <input type="email" id="campoEmail" placeholder="DIGITE SEU E-MAIL" required>
+                            <input type="text" name="name" id="campoNome" placeholder="DIGITE SEU NOME" required>
+                            <input type="email" name="email" id="campoEmail" placeholder="DIGITE SEU E-MAIL" required>
                         </div>
-                        <input type="text" id="campoAssunto" placeholder="DIGITE O ASSUNTO" required>
-                        <textarea id="campoMensagem" placeholder="DIGITE SUA MENSAGEM" rows="5" required></textarea>
+                        <input type="text" name="subject" id="campoAssunto" placeholder="DIGITE O ASSUNTO" required>
+                        <textarea name="message" id="campoMensagem" placeholder="DIGITE SUA MENSAGEM" rows="5" required></textarea>
                         <button type="submit" class="botao-enviar-customizado">
                             <span class="texto-botao-enviar">ENVIAR MENSAGEM</span>
                             <span class="circulo-icone-botao">
